@@ -181,6 +181,7 @@ mod tests {
             oversized_transfer: Default::default(),
             open_stream: Default::default(),
             authorization: None,
+            max_event_age: Duration::from_secs(300),
         };
 
         let config = GatewayConfig {
